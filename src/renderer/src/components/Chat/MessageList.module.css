@@ -1,0 +1,122 @@
+.messageList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+.messageWrapper {
+  display: flex;
+  width: 100%;
+}
+
+.messageWrapper.user {
+  justify-content: flex-end;
+}
+
+.messageWrapper.agent {
+  justify-content: flex-start;
+}
+
+.messageBubble {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 20px;
+  max-width: 80%;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.messageWrapper.user .messageBubble {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+  border-bottom-right-radius: 4px;
+}
+
+.messageWrapper.agent .messageBubble {
+  border-bottom-left-radius: 4px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.messageWrapper.user .avatar {
+  display: none; /* Hide for cleaner look, or style if desired */
+}
+
+.messageWrapper.agent .avatar {
+  background-color: var(--accent-dark);
+  color: var(--text-primary);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  word-break: break-word;
+}
+
+/* Markdown styling overrides */
+.content p {
+  margin: 0;
+}
+
+.content p:not(:last-child) {
+  margin-bottom: 0.5rem;
+}
+
+.content pre {
+  background: var(--bg-primary);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 0.5rem 0;
+  border: 1px solid var(--glass-border);
+}
+
+.content code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+}
+
+.content pre code {
+  background: none;
+  padding: 0;
+}
+
+.content ul, .content ol {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.content table {
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+  width: 100%;
+}
+
+.content th, .content td {
+  border: 1px solid var(--glass-border);
+  padding: 0.5rem;
+  text-align: left;
+}

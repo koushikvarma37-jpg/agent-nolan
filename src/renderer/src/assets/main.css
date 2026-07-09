@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+  /* Colors */
+  --bg-primary: #faf7f2;
+  --bg-secondary: #f0ebe1;
+  --bg-glass: rgba(250, 247, 242, 0.6);
+  --bg-glass-dark: rgba(240, 235, 225, 0.75);
+  
+  --text-primary: #2c2a29;
+  --text-secondary: #5c5855;
+  --text-tertiary: #8b8580;
+  
+  --accent-light: #e6dfd3;
+  --accent-dark: #d4c8b8;
+  
+  --border-color: rgba(44, 42, 41, 0.1);
+  --border-color-light: rgba(44, 42, 41, 0.05);
+  
+  --shadow-sm: 0 4px 12px rgba(44, 42, 41, 0.03);
+  --shadow-md: 0 8px 24px rgba(44, 42, 41, 0.05);
+  --shadow-glass: 0 8px 32px 0 rgba(44, 42, 41, 0.07);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  overflow: hidden; /* App is desktop-native, handle scroll internally */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color-light);
+  box-shadow: var(--shadow-glass);
+}
